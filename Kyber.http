@@ -1,0 +1,6 @@
+@Kyber_HostAddress = http://localhost:5019
+
+GET {{Kyber_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
